@@ -35,7 +35,12 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
             // We recommend hiding the loading indicator once done.
         }
         
-        SBUGlobals.currentUser = SBUUser(userId: "USER_ID") // TODO: Specify your user ID.
+        SBUGlobals.currentUser = SBUUser(userId: "sample-alice") // TODO: Specify your user ID.
+        // Set the user's access token in the Xcode scheme, so that it stays out of the code. In production, get the token
+        // from your own server, which issues it with the Platform API. Never put a Platform API token in the app.
+        let token = ProcessInfo.processInfo.environment["SENDBIRD_ACCESS_TOKEN"]
+        SBUGlobals.accessToken = token
+        SampleUsers.useInUserSelection()
 
         return true
     }

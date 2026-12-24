@@ -62,7 +62,7 @@ class OrderStatusViewController: UIViewController {
         orderNumber: "Order #12345",
         items: ["Pizza", "Coke"],
         status: "In transit",
-        deliveryPersonId: "YOUR_DELIVERY_PERSON_ID"   // TODO: Replace with actual delivery person ID
+        deliveryPersonId: "sample-bob"   // TODO: Replace with actual delivery person ID
     )
     
     override func viewDidLoad() {
@@ -91,7 +91,7 @@ class OrderStatusViewController: UIViewController {
                 params.isDistinct = true  // Reuse the channel if it already exists
                 GroupChannel.createChannel(params: params) { (channel, error) in
                     guard let channel = channel, error == nil else {
-                        print("Error creating a channel:", error?.localizedDescription ?? "unknown error")
+                        self.showError(title: "Couldn't create the channel", error: error)
                         return
                     }
                     
@@ -99,8 +99,16 @@ class OrderStatusViewController: UIViewController {
                     let chattingVC = SBUGroupChannelViewController(channel: channel)
                     self.navigationController?.pushViewController(chattingVC, animated: true)
                 }
+            } else {
+                self.showError(title: "Couldn't connect", error: error)
             }
         }
+    }
+    
+    private func showError(title: String, error: SBError?) {
+        let alert = UIAlertController(title: title, message: error?.localizedDescription, preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: "OK", style: .default))
+        present(alert, animated: true)
     }
 }
 
