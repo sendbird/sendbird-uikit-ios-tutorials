@@ -12,6 +12,7 @@
 		37A9A3BD2BDCEB790036CEE0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A9A3BC2BDCEB790036CEE0 /* AppDelegate.swift */; };
 		37A9A3BF2BDCEB790036CEE0 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A9A3BE2BDCEB790036CEE0 /* SceneDelegate.swift */; };
 		37A9A3C12BDCEB790036CEE0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A9A3C02BDCEB790036CEE0 /* ViewController.swift */; };
+		DC179F1DCA602F049E5A1536 /* SampleUsers.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D93B014DDDF0E3B43F1890 /* SampleUsers.swift */; };
 		37A9A3C42BDCEB790036CEE0 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 37A9A3C22BDCEB790036CEE0 /* Main.storyboard */; };
 		37A9A3C62BDCEB7A0036CEE0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37A9A3C52BDCEB7A0036CEE0 /* Assets.xcassets */; };
 		37A9A3C92BDCEB7A0036CEE0 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 37A9A3C72BDCEB7A0036CEE0 /* LaunchScreen.storyboard */; };
@@ -22,6 +23,7 @@
 		37A9A3BC2BDCEB790036CEE0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		37A9A3BE2BDCEB790036CEE0 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		37A9A3C02BDCEB790036CEE0 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C5D93B014DDDF0E3B43F1890 /* SampleUsers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleUsers.swift; sourceTree = "<group>"; };
 		37A9A3C32BDCEB790036CEE0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		37A9A3C52BDCEB7A0036CEE0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		37A9A3C82BDCEB7A0036CEE0 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -63,6 +65,7 @@
 				37A9A3BC2BDCEB790036CEE0 /* AppDelegate.swift */,
 				37A9A3BE2BDCEB790036CEE0 /* SceneDelegate.swift */,
 				37A9A3C02BDCEB790036CEE0 /* ViewController.swift */,
+				C5D93B014DDDF0E3B43F1890 /* SampleUsers.swift */,
 				37A9A3C22BDCEB790036CEE0 /* Main.storyboard */,
 				37A9A3C52BDCEB7A0036CEE0 /* Assets.xcassets */,
 				37A9A3C72BDCEB7A0036CEE0 /* LaunchScreen.storyboard */,
@@ -151,6 +154,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				37A9A3C12BDCEB790036CEE0 /* ViewController.swift in Sources */,
+				DC179F1DCA602F049E5A1536 /* SampleUsers.swift in Sources */,
 				37A9A3BD2BDCEB790036CEE0 /* AppDelegate.swift in Sources */,
 				37A9A3BF2BDCEB790036CEE0 /* SceneDelegate.swift in Sources */,
 			);
