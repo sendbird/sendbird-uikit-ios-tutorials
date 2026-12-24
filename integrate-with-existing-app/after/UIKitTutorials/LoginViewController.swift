@@ -43,6 +43,14 @@ class LoginViewController: UIViewController {
         super.viewDidLoad()
         view.backgroundColor = .white
         setupViews()
+        
+        // On a small screen, the keyboard covers the login button. Return or a tap outside the fields hides it.
+        [userIdTextField, accessTokenTextField].forEach { $0.delegate = self }
+        view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(dismissKeyboard)))
+    }
+    
+    @objc private func dismissKeyboard() {
+        view.endEditing(true)
     }
     
     private func setupViews() {
@@ -75,5 +83,12 @@ class LoginViewController: UIViewController {
             let orderStatusVC = OrderStatusViewController()
             navigationController?.pushViewController(orderStatusVC, animated: true)
         }
+    }
+}
+
+extension LoginViewController: UITextFieldDelegate {
+    func textFieldShouldReturn(_ textField: UITextField) -> Bool {
+        textField.resignFirstResponder()
+        return true
     }
 }
